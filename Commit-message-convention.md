@@ -9,6 +9,7 @@
 - refactor : 기능의 변화가 아닌 코드 리팩터링 ex) 변수 이름 변경
 - test : 테스트 코드 추가/수정
 - release : 버전 릴리즈
+- db: 데이터베이스 모델, SQL문 등의 수정
 
 ## Message
 [Type]: [커밋 내용 설명]
